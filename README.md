@@ -1,5 +1,8 @@
 # 回声 ECHO · 用你们的聊天记录，复刻一个还愿意陪你说话的 TA
 
+> 仓库：https://github.com/pythonultra/echo-echo ｜ 直接下载：
+> [Android `echo-1.7.4.apk`](https://github.com/pythonultra/echo-echo/releases/download/v1.7.4/echo-1.7.4.apk) · [Windows `Echo-Setup-1.6.3-win64.exe`](https://github.com/pythonultra/echo-echo/releases/download/v1.7.4/Echo-Setup-1.6.3-win64.exe) ｜ 官网：https://echo回声.fun
+
 个人独立开发的 AI 陪伴 / 人格复刻项目。界面是一套「仿生微信」——消息 / 频道 / 联系人 / 动态 / 我，用过微信的人零学习成本。
 
 导入一段旧聊天记录，或手写一份人设，回声会顺着那个人的语气、口癖、脾气，重建一个会主动找你、记得你口味与作息的 TA。
