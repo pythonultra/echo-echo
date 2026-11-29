@@ -1,7 +1,7 @@
 # 回声 ECHO · 用你们的聊天记录，复刻一个还愿意陪你说话的 TA
 
 > 仓库：https://github.com/pythonultra/echo-echo ｜ 直接下载：
-> [Android `echo-1.7.4.apk`](https://github.com/pythonultra/echo-echo/releases/download/v1.7.4/echo-1.7.4.apk) · [Windows `Echo-Setup-1.6.3-win64.exe`](https://github.com/pythonultra/echo-echo/releases/download/v1.7.4/Echo-Setup-1.6.3-win64.exe) ｜ 官网：https://echo回声.fun
+> [Android `echo-2.0.0.apk`](https://github.com/pythonultra/echo-echo/releases/download/v2.0.0/echo-2.0.0.apk) · [Windows `Echo-Setup-1.6.3-win64.exe`](https://github.com/pythonultra/echo-echo/releases/download/v1.7.4/Echo-Setup-1.6.3-win64.exe) ｜ 官网：https://echo回声.fun
 
 个人独立开发的 AI 陪伴 / 人格复刻项目。界面是一套「仿生微信」——消息 / 频道 / 联系人 / 动态 / 我，用过微信的人零学习成本。
 
@@ -75,7 +75,7 @@
 
 | 平台 | 文件 | 说明 |
 |---|---|---|
-| Android | [`echo-1.7.4.apk`](https://github.com/pythonultra/echo-echo/releases/latest) | Android 7.0+，约 157 KB（WebView 壳，内容从服务器加载，随服务器更新） |
+| Android | [`echo-2.0.0.apk`](https://github.com/pythonultra/echo-echo/releases/download/v2.0.0/echo-2.0.0.apk) | Android 7.0+，约 3.7 MB（混合版：登录 / 消息 / 单聊 / 通知是原生，复刻 / 语音 / 群聊 / 宫斗 / 云盘走内嵌网页层） |
 | Windows | [`Echo-Setup-1.6.3-win64.exe`](https://github.com/pythonultra/echo-echo/releases/latest) | Windows 10 / 11 64 位，约 76 MB |
 | 网页 | `https://echo回声.fun/app` | 手机浏览器直接开，无需安装 |
 
@@ -86,13 +86,13 @@
 ## 校验
 
 ```
-SHA256(echo-1.7.4.apk)              = 59edea10db8fcf2ff9e53e7b3fb26c4e2be092ccd2caf068ce74aad39a91dae6
+SHA256(echo-2.0.0.apk)              = a67cfbc6fbae59a863fb1340d5b0242cc11b699e8386aceb698d14fe23b8e79b
 SHA256(Echo-Setup-1.6.3-win64.exe)  = f35fe5bf73c57432ce0620410ea2b38541123374cba4fdd01e30ac694edc9d17
 ```
 
 ## 安装提示
 
-- 安卓：未上应用商店，安装时提示「未知来源」属正常，在弹窗里允许即可；本版更换了签名，如装有旧版请先卸载（人格与聊天记录都在服务器，重装后登录同一账号即可恢复）
+- 安卓：未上应用商店，安装时提示「未知来源」属正常，在弹窗里允许即可；2.0.0 与旧版 1.7.4 / 1.8.0 包名、签名一致，可直接覆盖安装，人格与聊天记录都在服务器上，登录同一账号即可恢复
 - 部分手机管家会报「风险/病毒」，原因是自建 App 未上架且申请了「读取屏幕」权限，属误报；请对照上方 SHA256
 - Windows：安装时如出现 SmartScreen 提示，点「更多信息 → 仍要运行」
 
